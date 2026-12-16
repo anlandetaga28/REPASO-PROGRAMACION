@@ -1,1 +1,2 @@
 {"momento": "2026-12-16T04:51:15Z", "fecha": "2026-12-16", "equipo": "g02", "canal": "ensayo", "estado": "ensayo", "modo": "ensayo", "intentos": 0, "detalle": "canales listos: slack"}
+{"momento": "2026-12-16T05:00:53Z", "fecha": "2026-12-16", "equipo": "g02", "canal": "slack", "estado": "enviado", "modo": "real", "intentos": 1, "detalle": "ok"}
