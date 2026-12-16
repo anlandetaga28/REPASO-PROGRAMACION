@@ -1,0 +1,7 @@
+ASUNTO: [Observatorio G02] Informe del 2026-12-16 · robot VERDE
+
+El endeudamiento privado se expande frente al PIB mientras la cartera vencida se mantiene estable
+
+Estado del robot: VERDE
+Informe completo (PDF): https://github.com/anlandetaga28/REPASO-PROGRAMACION/blob/main/reports/informe_g02.pdf
+Fuente y fecha de los datos: dentro del informe, en la sección «Calidad de los datos».
