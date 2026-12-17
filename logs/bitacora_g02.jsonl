@@ -25,3 +25,8 @@
 {"momento_utc": "2026-12-16T19:51:04+00:00", "corrida": "49889082170", "equipo": "g02", "nivel": "WARNING", "evento": "FS.AST.PRVT.GD.ZS: intento 3 falló; espero 8 s y reintento", "error": "HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)"}
 {"momento_utc": "2026-12-16T19:51:42+00:00", "corrida": "49889082170", "equipo": "g02", "nivel": "ERROR", "evento": "la fuente falló: FS.AST.PRVT.GD.ZS: no contestó después de 4 intentos (HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30))"}
 {"momento_utc": "2026-12-16T19:51:42+00:00", "corrida": "49889082170", "equipo": "g02", "nivel": "INFO", "evento": "plan B: se conservan intactos los datos y el informe de la última corrida buena"}
+{"momento_utc": "2026-12-17T16:20:44+00:00", "corrida": "50099513767", "equipo": "g02", "nivel": "INFO", "evento": "inicio de la corrida", "simulacro": false}
+{"momento_utc": "2026-12-17T16:20:44+00:00", "corrida": "50099513767", "equipo": "g02", "nivel": "INFO", "evento": "FS.AST.PRVT.GD.ZS: recibido"}
+{"momento_utc": "2026-12-17T16:20:45+00:00", "corrida": "50099513767", "equipo": "g02", "nivel": "INFO", "evento": "FB.AST.NPER.ZS: recibido"}
+{"momento_utc": "2026-12-17T16:20:45+00:00", "corrida": "50099513767", "equipo": "g02", "nivel": "INFO", "evento": "datos aprobados y guardados", "filas": 22, "archivo": "data/indicadores_g02.csv"}
+{"momento_utc": "2026-12-17T16:20:46+00:00", "corrida": "50099513767", "equipo": "g02", "nivel": "INFO", "evento": "informe PDF generado", "archivo": "reports/informe_g02.pdf", "paginas": 2, "kb": 55}
