@@ -6,3 +6,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-16T19:51:42+00:00,49889082170,rojo,"la fuente falló: FS.AST.PRVT.GD.ZS: no contestó después de 4 intentos (HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30))",0,134.2
 2026-12-17T16:20:46+00:00,50099513767,verde,todo bien,22,2.0
 2026-12-18T16:06:43+00:00,50334014324,verde,todo bien,22,2.1
+2026-12-19T15:24:33+00:00,50504558642,verde,todo bien,22,1.6
